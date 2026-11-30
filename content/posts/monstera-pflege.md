@@ -9,7 +9,7 @@ imageAlt: "Monstera deliciosa mit geschlitzten Blättern und Kletterhilfe neben 
 category: "Pflanzenpflege"
 seoTitle: "Monstera pflegen: Standort, Gießen und Blattprobleme"
 excerpt: "Eine Monstera braucht Tageslicht, einen Topf mit Wasserabzug und Platz zum Klettern. So stimmst du die Pflege auf deine Wohnung und die Jahreszeit ab."
-relatedSlugs: ["grosse-zimmerpflanzen", "pflegeleichte-zimmerpflanzen", "trauermuecken-bekaempfen", "monstera-vermehren"]
+relatedSlugs: ["grosse-zimmerpflanzen", "pflegeleichte-zimmerpflanzen", "trauermuecken-bekaempfen", "monstera-vermehren", "philodendron-pflege"]
 showToc: true
 ---
 

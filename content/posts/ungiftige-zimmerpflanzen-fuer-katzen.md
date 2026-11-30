@@ -9,7 +9,7 @@ imageAlt: "Bergpalme Chamaedorea elegans im Terrakottatopf; eine Katze sitzt mit
 category: "Pflanzenauswahl"
 seoTitle: "Ungiftige Zimmerpflanzen für Katzen: 10 geprüfte Arten"
 excerpt: "Zehn konkret benannte Zimmerpflanzen, die laut ASPCA für Katzen ungiftig sind – von Bergpalme bis Bananenpflanze, jeweils mit Standort und Pflege-Kurzprofil. Dazu die ehrliche Warnliste: Welche beliebten Arten für Katzen giftig sind, warum echte Lilien ein absolutes No-Go sind und was du tust, wenn deine Katze trotz allem Blätter frisst."
-relatedSlugs: ["ungiftige-zimmerpflanzen-fuer-hunde", "farn-pflege", "gruenlilie-pflege", "calathea-pflege", "orchideen-pflege"]
+relatedSlugs: ["ungiftige-zimmerpflanzen-fuer-hunde", "farn-pflege", "gruenlilie-pflege", "calathea-pflege", "orchideen-pflege", "peperomia-pflege"]
 showToc: true
 ---
 

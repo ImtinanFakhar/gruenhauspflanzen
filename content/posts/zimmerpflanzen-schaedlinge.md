@@ -9,7 +9,7 @@ image: "/images/posts/zimmerpflanzen-schaedlinge/zimmerpflanzen-schaedlinge-01.w
 category: "Zimmerpflanzen"
 seoTitle: "Schädlinge an Zimmerpflanzen erkennen & bekämpfen"
 imageAlt: "Zimmerpflanze wird mit einer Lupe auf Schädlinge an den Blättern untersucht"
-relatedSlugs: ["trauermuecken-bekaempfen", "spinnmilben-bekaempfen", "blattlaeuse-bekaempfen", "wolllaeuse-bekaempfen", "schildlaeuse-bekaempfen", "thripse-bekaempfen"]
+relatedSlugs: ["trauermuecken-bekaempfen", "spinnmilben-bekaempfen", "blattlaeuse-bekaempfen", "wolllaeuse-bekaempfen", "schildlaeuse-bekaempfen", "thripse-bekaempfen", "nuetzlinge-gegen-schaedlinge"]
 showToc: true
 ---
 

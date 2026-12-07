@@ -9,7 +9,7 @@ imageAlt: "Blatt einer Zimmerpflanze mit silbrigen Flecken und Sprenkeln durch T
 category: "Zimmerpflanzen"
 seoTitle: "Thripse bekämpfen: Erkennen, Hausmittel & Nützlinge"
 excerpt: "Silbrige Flecken auf den Blättern, schwarze Pünktchen und verkrüppelte Triebspitzen? So erkennst du Thripse sicher, unterbrichst ihren Lebenszyklus und hältst sie mit Blautafeln, Neemöl und Nützlingen dauerhaft fern."
-relatedSlugs: ["zimmerpflanzen-schaedlinge", "spinnmilben-bekaempfen", "blattlaeuse-bekaempfen", "trauermuecken-bekaempfen"]
+relatedSlugs: ["zimmerpflanzen-schaedlinge", "spinnmilben-bekaempfen", "blattlaeuse-bekaempfen", "trauermuecken-bekaempfen", "nuetzlinge-gegen-schaedlinge"]
 showToc: true
 ---
 

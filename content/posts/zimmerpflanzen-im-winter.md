@@ -9,7 +9,7 @@ imageAlt: "Zimmerpflanzen auf einer hellen Fensterbank im Winter, draußen Schne
 category: "Zimmerpflanzen"
 seoTitle: "Zimmerpflanzen im Winter pflegen: Licht, Wasser & Heizungsluft"
 excerpt: "Der Winter macht Zimmerpflanzen nicht müde, er macht ihnen das Leben schwer: wenig Licht, trockene Heizungsluft und ein Gießrhythmus wie im Sommer. Dieser Ratgeber zeigt, was du von November bis März wirklich ändern musst – und was du dir getrost sparen kannst."
-relatedSlugs: ["zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "braune-blattspitzen-zimmerpflanzen", "trauermuecken-bekaempfen", "spinnmilben-bekaempfen"]
+relatedSlugs: ["zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "braune-blattspitzen-zimmerpflanzen", "trauermuecken-bekaempfen", "spinnmilben-bekaempfen", "weihnachtsstern-pflege"]
 showToc: true
 ---
 

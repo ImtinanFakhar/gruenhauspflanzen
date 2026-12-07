@@ -9,7 +9,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Kakteen Pflege: Licht, Substrat, Gießen & Winterruhe"
 imageAlt: "Sammlung verschiedener Kakteen in Terrakottatöpfen auf einer sonnigen Fensterbank"
 excerpt: "Kakteen sind Sukkulenten mit einem unverwechselbaren Erkennungszeichen: den Areolen. Ihre Pflege folgt aus ihrer Wüstennatur – sehr viel Licht, grobe mineralische Erde, Wasser nach dem Prinzip durchtränken und trocknen lassen und eine kühle, trockene Winterruhe, ohne die die meisten Arten nicht blühen."
-relatedSlugs: ["sukkulenten-pflege", "zimmerpflanzen-duengen", "wolllaeuse-bekaempfen", "zimmerpflanzen"]
+relatedSlugs: ["sukkulenten-pflege", "zimmerpflanzen-duengen", "wolllaeuse-bekaempfen", "zimmerpflanzen", "weihnachtskaktus-pflege"]
 showToc: true
 ---
 

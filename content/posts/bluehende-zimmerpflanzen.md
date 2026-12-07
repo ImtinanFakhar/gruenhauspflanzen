@@ -10,7 +10,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Blühende Zimmerpflanzen: 12 Arten mit Blütezeit & Pflege"
 imageAlt: "Helle Fensterbank mit blühenden Zimmerpflanzen: Orchidee, Flammendes Käthchen und Usambaraveilchen in Töpfen"
 excerpt: "Blühende Zimmerpflanzen bringen Farbe in jeden Raum – vorausgesetzt, Licht und Pflege stimmen. Diese 12 Arten blühen zu versetzten Zeiten, sodass fast das ganze Jahr über irgendetwas in Blüte steht."
-relatedSlugs: ["zimmerpflanzen", "blumen-fuer-die-fensterbank", "orchideen-pflege", "einblatt-pflege"]
+relatedSlugs: ["zimmerpflanzen", "blumen-fuer-die-fensterbank", "orchideen-pflege", "einblatt-pflege", "weihnachtsstern-pflege", "amaryllis-pflege"]
 showToc: true
 ---
 

@@ -10,7 +10,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Glücksfeder Pflege: Standort, Gießen & Schlafzimmer-Tipps"
 imageAlt: "Große Glücksfeder Zamioculcas zamiifolia in einem hellen Wohnzimmer"
 excerpt: "Die Glücksfeder gilt als robuste Zimmerpflanze. Erfahre, welcher Standort passt, wie du richtig gießt und wie sich Zamioculcas vermehren lässt."
-relatedSlugs: ["pflegeleichte-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "grosse-zimmerpflanzen"]
+relatedSlugs: ["pflegeleichte-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "grosse-zimmerpflanzen", "zimmerpflanzen-entstauben"]
 showToc: true
 ---
 

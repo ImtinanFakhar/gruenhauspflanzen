@@ -9,7 +9,7 @@ imageAlt: "Raubmilbe auf einem grünen Blatt einer Zimmerpflanze auf der Jagd na
 category: "Zimmerpflanzen"
 seoTitle: "Nützlinge gegen Schädlinge: Raubmilben, Florfliegen & Co."
 excerpt: "Statt zur Giftspritze zu greifen, kannst du dir die natürlichen Feinde der Schädlinge ins Haus holen: Raubmilben, Florfliegenlarven und Schlupfwespen jagen Thripse, Spinnmilben und Schildläuse gezielt und gründlich. Dieser Ratgeber zeigt, welcher Nützling gegen welchen Schädling hilft, wie du ihn ausbringst und wo die ehrlichen Grenzen der Methode liegen."
-relatedSlugs: ["thripse-bekaempfen", "spinnmilben-bekaempfen", "wolllaeuse-bekaempfen", "schildlaeuse-bekaempfen", "zimmerpflanzen-schaedlinge"]
+relatedSlugs: ["thripse-bekaempfen", "spinnmilben-bekaempfen", "wolllaeuse-bekaempfen", "schildlaeuse-bekaempfen", "zimmerpflanzen-schaedlinge", "neemoel-gegen-schaedlinge"]
 showToc: true
 ---
 

@@ -10,7 +10,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Efeutute pflegen: Standort, Gießen & Vermehren"
 imageAlt: "Efeutute mit langen Ranken, die von einem Holzregal herabhängen"
 excerpt: "Die Efeutute ist eine der dankbarsten Rankpflanzen für die Wohnung. Erfahre, welcher Standort passt, wie du richtig gießt und wie sie sich über Stecklinge vermehren lässt."
-relatedSlugs: ["haengepflanzen-wenig-licht", "luftreinigende-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "efeutute-vermehren"]
+relatedSlugs: ["haengepflanzen-wenig-licht", "luftreinigende-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "efeutute-vermehren", "kletterpflanzen-zimmer"]
 showToc: true
 ---
 

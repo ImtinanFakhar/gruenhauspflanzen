@@ -9,7 +9,7 @@ imageAlt: "Areca-Palme mit hellgrünen, fedrigen Wedeln und mehreren bambusartig
 category: "Zimmerpflanzen"
 seoTitle: "Areca Palme Pflege: Gießen, Luftfeuchtigkeit & braune Spitzen"
 excerpt: "Die Areca ist die Palme für Ungeduldige: Sie wächst schnell, wirkt sofort tropisch und kostet wenig. Ihr Preis ist ein anderer – sie will Feuchtigkeit, weiches Wasser und einen hellen Platz. Was sie dafür braucht und warum braune Spitzen bei ihr fast immer dieselbe Ursache haben."
-relatedSlugs: ["kentia-palme-pflege", "grosse-zimmerpflanzen", "braune-blattspitzen-zimmerpflanzen", "luftreinigende-zimmerpflanzen", "ungiftige-zimmerpflanzen-fuer-katzen"]
+relatedSlugs: ["kentia-palme-pflege", "grosse-zimmerpflanzen", "braune-blattspitzen-zimmerpflanzen", "luftreinigende-zimmerpflanzen", "ungiftige-zimmerpflanzen-fuer-katzen", "zimmerpalme-pflege"]
 showToc: true
 ---
 

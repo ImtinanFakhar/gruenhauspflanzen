@@ -10,7 +10,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Glücksfeder Pflege: Standort, Gießen & Schlafzimmer-Tipps"
 imageAlt: "Große Glücksfeder Zamioculcas zamiifolia in einem hellen Wohnzimmer"
 excerpt: "Die Glücksfeder gilt als robuste Zimmerpflanze. Erfahre, welcher Standort passt, wie du richtig gießt und wie sich Zamioculcas vermehren lässt."
-relatedSlugs: ["pflegeleichte-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "grosse-zimmerpflanzen", "zimmerpflanzen-entstauben"]
+relatedSlugs: ["pflegeleichte-zimmerpflanzen", "zimmerpflanzen-fur-schwach-beleuchtete", "grosse-zimmerpflanzen", "zimmerpflanzen-entstauben", "ungiftige-zimmerpflanzen-fuer-katzen", "zimmerpflanzen-fuer-anfaenger"]
 showToc: true
 ---
 
@@ -307,6 +307,10 @@ Am einfachsten vermehrst du die Glücksfeder beim Umtopfen durch Teilen der Rhiz
 ### Welcher Standort ist für die Glücksfeder ideal?
 
 Die Glücksfeder ist beim Licht sehr flexibel: Sie wächst an hellen Plätzen am schnellsten, bleibt aber auch im Halbschatten und in dunkleren Ecken gesund. Nur direkte Mittagssonne verträgt sie schlecht, weil ihre Blätter dann ausbleichen können. Normale Zimmertemperaturen zwischen 18 und 24 Grad sind ideal.
+
+## Passende Ergänzungen: Blüten zur Weihnachtszeit
+
+Die Glücksfeder punktet das ganze Jahr über mit ihrem Laub – wer zur Weihnachtszeit zusätzlich Blüten möchte, findet in unserem Ratgeber zur [Weihnachtsstern-Pflege](/weihnachtsstern-pflege/) alles Wichtige, damit die farbigen Hochblätter lange halten und die Pflanze im nächsten Jahr wieder austreibt. Ebenfalls ein Klassiker der Saison ist die [Amaryllis](/amaryllis-pflege/): Aus der Zwiebel schiebt sie innerhalb weniger Wochen einen imposanten Blütenschaft, wenn Standort und Gießen stimmen. Beide ergänzen die ruhige, grüne Glücksfeder gut, ohne ihr den Platz streitig zu machen.
 
 ## Fazit: Die Glücksfeder ist robust, wenn du sie nicht zu nass hältst
 

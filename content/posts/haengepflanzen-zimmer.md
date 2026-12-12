@@ -9,7 +9,7 @@ imageAlt: "Mehrere Ampelpflanzen mit langen grünen Ranken hängen in unterschie
 category: "Zimmerpflanzen"
 seoTitle: "Hängepflanzen fürs Zimmer: 12 Ampelpflanzen für Regal, Wand & Fenster"
 excerpt: "Zwölf Hängepflanzen für jedes Zimmer – von der Efeutute auf dem Regal bis zur Erbsenpflanze am sonnigen Fenster. Mit ehrlichen Lichtangaben, Haustier-Hinweisen und der praktischen Antwort auf die Frage, wie man eine Ampel überhaupt gießt."
-relatedSlugs: ["haengepflanzen-wenig-licht", "efeutute-pflege", "gruenlilie-pflege", "farn-pflege", "zimmerpflanzen", "kletterpflanzen-zimmer"]
+relatedSlugs: ["haengepflanzen-wenig-licht", "efeutute-pflege", "gruenlilie-pflege", "farn-pflege", "zimmerpflanzen", "kletterpflanzen-zimmer", "erbsenpflanze-pflege"]
 showToc: true
 ---
 

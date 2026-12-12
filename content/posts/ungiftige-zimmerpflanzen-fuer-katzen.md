@@ -1,35 +1,36 @@
 ---
-title: "Ungiftige Zimmerpflanzen für Katzen: 10 geprüfte Arten"
+title: "Ungiftige Zimmerpflanzen für Katzen: 13 ASPCA-geprüfte Arten + Warnliste"
 slug: "ungiftige-zimmerpflanzen-fuer-katzen"
-date: "2026-11-24"
+date: "2026-12-12"
 author: "Grüne Hauspflanzen Redaktion"
-description: "10 Zimmerpflanzen, die laut ASPCA für Katzen ungiftig sind – mit Pflege-Kurzprofilen, Warnliste giftiger Arten und Tipps, wenn deine Katze trotzdem knabbert."
+description: "13 Zimmerpflanzen, die laut ASPCA für Katzen ungiftig sind – von Bergpalme bis Hoya, mit Pflege-Kurzprofilen, Warnliste giftiger Arten und Notfall-Tipps."
 image: "/images/posts/ungiftige-zimmerpflanzen-fuer-katzen/bergpalme-katze-wohnzimmer.webp"
 imageAlt: "Bergpalme Chamaedorea elegans im Terrakottatopf; eine Katze sitzt mit Abstand dahinter im hellen Wohnzimmer"
 category: "Pflanzenauswahl"
-seoTitle: "Ungiftige Zimmerpflanzen für Katzen: 10 geprüfte Arten"
-excerpt: "Zehn konkret benannte Zimmerpflanzen, die laut ASPCA für Katzen ungiftig sind – von Bergpalme bis Bananenpflanze, jeweils mit Standort und Pflege-Kurzprofil. Dazu die ehrliche Warnliste: Welche beliebten Arten für Katzen giftig sind, warum echte Lilien ein absolutes No-Go sind und was du tust, wenn deine Katze trotz allem Blätter frisst."
+seoTitle: "Ungiftige Zimmerpflanzen für Katzen: 13 ASPCA-geprüfte Arten + Warnliste"
+excerpt: "13 konkret benannte Zimmerpflanzen, die laut ASPCA für Katzen ungiftig sind – von Bergpalme und Hoya bis Bananenpflanze, jeweils mit Standort und Pflege-Kurzprofil. Dazu die ehrliche Warnliste: Welche beliebten Arten für Katzen giftig sind, warum echte Lilien ein absolutes No-Go sind und was du tust, wenn deine Katze trotz allem Blätter frisst."
 relatedSlugs: ["ungiftige-zimmerpflanzen-fuer-hunde", "farn-pflege", "gruenlilie-pflege", "calathea-pflege", "orchideen-pflege", "peperomia-pflege"]
 showToc: true
 ---
 
-**Ungiftige Zimmerpflanzen für Katzen** gibt es mehr, als viele denken – du musst nur die richtigen Arten kennen. In diesem Ratgeber stellen wir dir zehn Pflanzen vor, die in der Datenbank der [ASPCA](https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list) als ungiftig für Katzen geführt werden: Bergpalme, Zwergpfeffer, Bostonfarn, Phalaenopsis-Orchidee, Grünlilie, Calathea, Haworthia, Areca-Palme, Kentia-Palme und Bananenpflanze. Die ASPCA-Liste ist dabei unser Maßstab, weil sie jede Art einzeln mit botanischem Namen prüft – genau die Genauigkeit, auf die es bei der Sicherheit deiner Katze ankommt.
+**Ungiftige Zimmerpflanzen für Katzen** gibt es mehr, als viele denken – du musst nur die richtigen Arten kennen. **Die Kurzantwort:** Für wenig Licht nimmst du die **Bergpalme** oder die **Kentia-Palme**, fürs Regal den **Zwergpfeffer** oder die **Fittonia**, als sichere Sukkulente die **Haworthia** statt Aloe vera, für Blüten die **Phalaenopsis-Orchidee** und für den großen Auftritt die **Areca-Palme**. Alle 13 Arten in diesem Ratgeber stehen in der Datenbank der [ASPCA](https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list) als ungiftig für Katzen: Bergpalme, Zwergpfeffer, Bostonfarn, Phalaenopsis-Orchidee, Grünlilie, Calathea, Haworthia, Hoya, Maranta, Fittonia, Areca-Palme, Kentia-Palme und Bananenpflanze. Die ASPCA-Liste ist dabei unser Maßstab, weil sie jede Art einzeln mit botanischem Namen prüft – genau die Genauigkeit, auf die es bei der Sicherheit deiner Katze ankommt. Weiter unten findest du außerdem die Warnliste der beliebten, aber giftigen Arten – echte Lilien sind der wichtigste Punkt darauf.
 
 Eines muss von Anfang an klar sein: **Ungiftig bedeutet nicht essbar.** „Ungiftig" heißt nur, dass von der Pflanze keine bekannte Giftwirkung ausgeht. Auch Pflanzenteile ohne Giftstoffe können nach dem Fressen den Magen reizen und zu Erbrechen führen – und Topferde, Dünger und Pflanzenschutzmittel gehören ohnehin nie in Katzenreichweite. Eine ungiftige Pflanze ist also kein Freifahrtschein zum Knabbern, sondern die sichere Basis, falls es doch passiert.
 
-Die wichtigste Kaufregel lautet deshalb: **Kaufe nach dem botanischen Namen auf dem Etikett.** Alltagsnamen wie „Palme", „Farn" oder „Lilie" bezeichnen oft ganz verschiedene Pflanzen – darunter auch giftige. Nur der lateinische Name sagt dir verlässlich, ob genau diese Art auf der ASPCA-Liste als ungiftig steht. Weiter unten findest du außerdem die Warnliste der beliebten, aber giftigen Arten – und praktische Tipps, wenn deine Katze trotz sicherer Auswahl an den Blättern knabbert. Für Hunde gilt eine eigene Auswahl, die wir in unserem Ratgeber zu [ungiftigen Zimmerpflanzen für Hunde](/ungiftige-zimmerpflanzen-fuer-hunde/) zusammengestellt haben.
+Die wichtigste Kaufregel lautet deshalb: **Kaufe nach dem botanischen Namen auf dem Etikett.** Alltagsnamen wie „Palme", „Farn" oder „Lilie" bezeichnen oft ganz verschiedene Pflanzen – darunter auch giftige. Nur der lateinische Name sagt dir verlässlich, ob genau diese Art auf der ASPCA-Liste als ungiftig steht. Praktische Tipps, wenn deine Katze trotz sicherer Auswahl an den Blättern knabbert, stehen weiter unten. Wenn du gerade erst mit Zimmerpflanzen anfängst, hilft dir parallel unser Ratgeber zu [Zimmerpflanzen für Anfänger](/zimmerpflanzen-fuer-anfaenger/) – prüfe dort aber jede Art einzeln gegen diese Liste, denn pflegeleicht heißt nicht automatisch katzenfreundlich. Für Hunde gilt eine eigene Auswahl, die wir in unserem Ratgeber zu [ungiftigen Zimmerpflanzen für Hunde](/ungiftige-zimmerpflanzen-fuer-hunde/) zusammengestellt haben.
 
 ![Bergpalme Chamaedorea elegans im Terrakottatopf; eine Katze sitzt mit Abstand dahinter im hellen Wohnzimmer](/images/posts/ungiftige-zimmerpflanzen-fuer-katzen/bergpalme-katze-wohnzimmer.webp)
 
-## Die 10 geprüften Arten im Detail
+## Die 13 geprüften Arten im Detail
 
-Alle zehn Arten unten stehen bei der ASPCA als ungiftig für Katzen. Zu jeder bekommst du Standort, ein Pflege-Kurzprofil und die Einordnung, warum sie im Katzenhaushalt funktioniert. Die Reihenfolge geht von kompakt zu groß: Die ersten Arten passen aufs Regal, die letzten brauchen Bodenfläche und Höhe. Wenn du schnell entscheiden willst, hilft dir diese Vorauswahl nach Standort:
+Alle 13 Arten unten stehen bei der ASPCA als ungiftig für Katzen. Zu jeder bekommst du Standort, ein Pflege-Kurzprofil und die Einordnung, warum sie im Katzenhaushalt funktioniert. Die Reihenfolge geht von kompakt zu groß: Die ersten Arten passen aufs Regal, die letzten brauchen Bodenfläche und Höhe. Wenn du schnell entscheiden willst, hilft dir diese Vorauswahl nach Standort:
 
 - **Wenig Licht (heller Schatten):** Bergpalme und Kentia-Palme
 - **Sonniges Fenster:** Haworthia und Bananenpflanze
 - **Blüten ohne Risiko:** Phalaenopsis-Orchidee
-- **Feuchter Raum wie das Bad:** Bostonfarn und Calathea
-- **Kleines Regal oder Schreibtisch:** Zwergpfeffer und Haworthia
+- **Feuchter Raum wie das Bad:** Bostonfarn, Calathea, Maranta und Fittonia
+- **Kleines Regal oder Schreibtisch:** Zwergpfeffer, Haworthia und Fittonia
+- **Hängend in der Ampel:** Hoya und Grünlilie
 - **Großer Auftritt im Wohnzimmer:** Areca-Palme, Kentia-Palme und Bananenpflanze
 
 ### 1. Bergpalme (Chamaedorea elegans)
@@ -68,17 +69,39 @@ Die **Haworthia** (vor allem *Haworthia fasciata* und *Haworthia attenuata*, die
 
 ![Haworthia mit weiß gepunkteten, rosettenförmigen Blättern in einem kleinen Topf auf einem Holzregal](/images/posts/ungiftige-zimmerpflanzen-fuer-katzen/haworthia-regal.webp)
 
-### 8. Areca-Palme (Dypsis lutescens)
+### 8. Hoya (Hoya carnosa)
+
+Die **Hoya**, auch Wachsblume genannt, führt die ASPCA als ungiftig für Katzen – sie ist die rankende Option in dieser Liste. **Standort:** hell ohne pralle Mittagssonne, gern in einer Hängeampel oder an einem Rankgitter; zu wenig Licht geht auf Kosten der Blüten. **Pflege:** Die fleischigen Blätter speichern Wasser, also eher sparsam gießen und die Erde zwischendurch antrocknen lassen. Ihre sternförmigen, wachsartigen Blüten erscheinen an kurzen Stielen, die du nach dem Verblühen nicht abschneiden solltest – an denselben Stellen blüht sie im nächsten Jahr wieder. **Warum katzenfreundlich:** Lange, herabhängende Ranken sind für Katzen unwiderstehlich – bei der Hoya ist das Spiel unbedenklich. Vorsicht nur beim Namen: „Wachsblume" wird im Handel auch für andere Arten verwendet, entscheide nach dem lateinischen Namen.
+
+### 9. Maranta (Maranta leuconeura)
+
+Die **Maranta** steht bei der ASPCA als ungiftig für Katzen und ist die ruhigere Schwester der Calathea: Ihre Blätter mit dem auffälligen Adermuster klappen abends nach oben, daher der Name Gebetspflanze. **Standort:** halbschattig ohne direkte Sonne, bei möglichst hoher Luftfeuchtigkeit – ein helles Bad oder ein Platz neben anderen Pflanzen passt gut. **Pflege:** Erde gleichmäßig leicht feucht halten und am besten mit kalkarmem Wasser gießen; trockene Heizungsluft quittiert sie mit braunen Blatträndern. Sie bleibt kompakt und wächst eher in die Breite als in die Höhe. **Warum katzenfreundlich:** Dekorative Musterblätter ohne Giftstoffe, dazu ein Wuchs, der auf dem Regal bleibt statt den Boden zu erobern. Wer Calatheen mag, aber eine etwas genügsamere Art sucht, ist bei der Maranta richtig.
+
+### 10. Fittonia (Fittonia albivenis)
+
+Die **Fittonia** führt die ASPCA als ungiftig für Katzen – sie ist die kleinste Art in dieser Auswahl und damit ideal für Schreibtisch, Regal oder ein offenes Terrarium. **Standort:** hell bis halbschattig, ohne direkte Sonne, die ihre dünnen Blätter verbrennt. **Pflege:** Sie braucht konstant leicht feuchte Erde und hohe Luftfeuchtigkeit; wird sie zu trocken, lässt sie dramatisch die Blätter hängen, erholt sich nach dem Gießen aber meist innerhalb weniger Stunden. Genau diese Ehrlichkeit macht sie anfängerfreundlich: Sie zeigt dir, wenn sie Durst hat, statt still zu leiden. **Warum katzenfreundlich:** Winzig, ungiftig und mit ihrem weiß oder rosa geaderten Laub ein echter Blickfang auf kleinem Raum. Ihr einziger Feind im Katzenhaushalt ist nicht die Katze, sondern trockene Luft.
+
+### 11. Areca-Palme (Dypsis lutescens)
 
 Die **Areca-Palme**, auch Goldfruchtpalme genannt, führt die ASPCA als ungiftig für Katzen. **Standort:** sehr hell, sie verträgt als eine der wenigen Palmen auch etwas direkte Sonne – und sie braucht Platz: Ausgewachsen wird sie im Zimmer 1,5 bis 2 Meter hoch und breit. **Pflege:** Erde gleichmäßig feucht halten und für Luftfeuchtigkeit sorgen; bei trockener Luft und kalkhaltigem Wasser bekommt sie braune Blattspitzen, bleibt aber grundsätzlich eine dankbare, schnell wachsende Palme. **Warum katzenfreundlich:** Eine echte, große Palme ohne Giftstoffe – wer Dschungel-Feeling im Wohnzimmer will und eine Katze hat, landet fast zwangsläufig bei ihr oder der Kentia-Palme. Ihre Wedel werden bespielt werden; das ist bei dieser Art kein Problem.
 
-### 9. Kentia-Palme (Howea forsteriana)
+### 12. Kentia-Palme (Howea forsteriana)
 
 Die **Kentia-Palme** steht bei der ASPCA als ungiftig für Katzen und gilt als die eleganteste Palme in dieser Liste. **Standort:** Sie verträgt von allen hier genannten Palmen am meisten Schatten und ist damit die Wahl für hellere Zimmerecken abseits des Fensters – ganz ohne Tageslicht geht es aber auch bei ihr nicht. **Pflege:** Sie wächst langsam, ist langlebig und verzeiht Pflegefehler eher als die Areca-Palme; sparsam gießen und Staunässe vermeiden reicht fast schon. Ihr langsamer Wuchs macht sie im Handel teurer – dafür kaufst du eine Pflanze für Jahrzehnte. Die ausführliche Anleitung findest du in unserem Ratgeber zur [Kentia-Palme pflegen](/kentia-palme-pflege/). **Warum katzenfreundlich:** Robust, ungiftig und so standfest, dass auch eine Katze, die sich an ihr reibt, sie nicht gleich umwirft.
 
-### 10. Bananenpflanze (Musa acuminata)
+### 13. Bananenpflanze (Musa acuminata)
 
-Die **Bananenpflanze** führt die ASPCA als ungiftig für Katzen – sie ist die größte und durstigste Pflanze dieser Auswahl. **Standort:** so hell wie möglich, idealerweise direkt am Süd- oder Westfenster; ohne viel Licht wächst sie dünn und instabil. **Pflege:** Als Starkzehrerin braucht sie reichlich Wasser, regelmäßigen Dünger und einen großen Topf; ihre riesigen Blätter reißen an den Rändern dekorativ ein, das ist normal und kein Schaden. Alles zur Haltung steht in unserem Ratgeber zur [Bananenpflanze pflegen](/bananenpflanze-pflege/). **Warum katzenfreundlich:** Die großen, weichen Blätter sind völlig unbedenklich – angeknabbert wird eher die Optik leiden als die Katze. Wer den Platz und das Licht hat, bekommt mit ihr die schnellste Dschungel-Wirkung aller zehn Arten.
+Die **Bananenpflanze** führt die ASPCA als ungiftig für Katzen – sie ist die größte und durstigste Pflanze dieser Auswahl. **Standort:** so hell wie möglich, idealerweise direkt am Süd- oder Westfenster; ohne viel Licht wächst sie dünn und instabil. **Pflege:** Als Starkzehrerin braucht sie reichlich Wasser, regelmäßigen Dünger und einen großen Topf; ihre riesigen Blätter reißen an den Rändern dekorativ ein, das ist normal und kein Schaden. Alles zur Haltung steht in unserem Ratgeber zur [Bananenpflanze pflegen](/bananenpflanze-pflege/). **Warum katzenfreundlich:** Die großen, weichen Blätter sind völlig unbedenklich – angeknabbert wird eher die Optik leiden als die Katze. Wer den Platz und das Licht hat, bekommt mit ihr die schnellste Dschungel-Wirkung aller 13 Arten.
+
+## Kauf-Checkliste: In 5 Schritten zur sicheren Pflanze
+
+Damit aus der Liste oben ein sicherer Kauf wird, arbeite diese fünf Punkte der Reihe nach ab – sie dauern zusammen keine fünf Minuten:
+
+1. **Botanischen Namen auf dem Etikett lesen.** Steht dort nur ein Alltagsname wie „Palme" oder „Farn", ist das kein Kauf, sondern ein Ratespiel. Fehlt der lateinische Name, frag im Handel nach oder lass die Pflanze stehen.
+2. **Gegen die ASPCA-Liste abgleichen.** Suche den botanischen Namen in der [ASPCA-Datenbank](https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list) und prüfe den Eintrag für Katzen – nicht für Hunde, denn die Bewertungen unterscheiden sich bei manchen Arten.
+3. **Verwechslungspartner ausschließen.** Haworthia statt Aloe vera, Bergpalme statt Sagopalme, Phalaenopsis statt Lilie: Die gefährlichen Doppelgänger stehen bei jeder Art oben und in der Warnliste unten.
+4. **Standort ehrlich prüfen.** Eine ungiftige Pflanze am falschen Platz geht ein – und eine kranke Pflanze mit abfallenden Blättern landet auf dem Boden, wo die Katze sie findet. Licht und Platz kommen vor der Optik.
+5. **Zu Hause erst außer Reichweite stellen.** Neue Pflanzen kommen zunächst in einen geschlossenen Raum, bis Etikett und Identität sicher sind. Erst dann bekommen sie ihren endgültigen Platz – samt abgedeckter Erde, wie unten beschrieben.
 
 ## Vorsicht: Diese beliebten Zimmerpflanzen sind für Katzen giftig
 
@@ -90,11 +113,12 @@ Die folgenden Arten stehen bei der ASPCA als giftig für Katzen. Sie sind belieb
 - **[Drachenbaum](/drachenbaum-pflege/) (*Dracaena*):** Enthält Saponine – Erbrechen, Appetitlosigkeit und bei Katzen typischerweise erweiterte Pupillen.
 - **[Yucca](/yucca-palme-pflege/) (*Yucca elephantipes*):** Ebenfalls Saponine – Erbrechen, Durchfall und Schwäche.
 - **[Aloe vera](/aloe-vera-pflege/):** Das Blattgel enthält Anthrachinone (Aloin) – Erbrechen, Durchfall, gelegentlich Zittern. Die sichere Alternative mit ähnlicher Optik ist die Haworthia aus der Liste oben.
+- **[Kroton](/kroton-pflege/) (*Codiaeum variegatum*):** Der farbenfrohe Kroton enthält reizende Stoffe im Milchsaft – nach dem Knabbern sind Speicheln, Erbrechen und Durchfall möglich. So dekorativ er ist: Im Katzenhaushalt gehört er hinter geschlossene Türen.
 - **[Einblatt](/einblatt-pflege/) (*Spathiphyllum*):** Calciumoxalat-Kristalle – Brennen im Maul und starkes Speicheln. Trotz des Namens keine echte Lilie, aber eben auch nicht ungiftig.
 
 ## Katze frisst trotzdem Blätter? Praktische Tipps
 
-Auch die sicherste Auswahl hilft wenig, wenn deine Katze jede Pflanze als Salatbar betrachtet – angeknabberte Blätter sind zwar bei den zehn Arten oben nicht gefährlich, aber ärgerlich, und an Erde und Dünger sollte sie ohnehin nicht kommen. Diese vier Maßnahmen funktionieren in der Praxis:
+Auch die sicherste Auswahl hilft wenig, wenn deine Katze jede Pflanze als Salatbar betrachtet – angeknabberte Blätter sind zwar bei den 13 Arten oben nicht gefährlich, aber ärgerlich, und an Erde und Dünger sollte sie ohnehin nicht kommen. Diese vier Maßnahmen funktionieren in der Praxis:
 
 **Katzengras als legale Ablenkung.** Viele Katzen knabbern an Grünzeug, um Haarballen loszuwerden und ihre Verdauung zu unterstützen. Biete deiner Katze eigenes Katzengras (Weizen- oder Gerstengras aus dem Zoohandel oder selbst gesät) an einem festen Platz an – wer ein legales Angebot hat, lässt die Zimmerpflanzen deutlich öfter in Ruhe. Stelle das Gras in die Nähe der Lieblingsplätze, nicht neben die Pflanzen, die geschützt werden sollen.
 
@@ -128,7 +152,7 @@ Nein. Eine als ungiftig eingestufte Zimmerpflanze ist keine Futterpflanze. Wiede
 
 ### Welche Pflanze passt bei weniger Licht?
 
-Von den zehn genannten Arten vertragen die **Bergpalme** und die **Kentia-Palme** einen Platz mit hellem Schatten am besten. Ohne Tageslicht braucht aber auch sie eine geeignete Pflanzenlampe. Für Standorte mit wenig, aber vorhandenem Tageslicht hilft dir unser [Ratgeber zu Zimmerpflanzen für wenig Licht](/zimmerpflanzen-fur-schwach-beleuchtete/) – prüfe dort die Haustierverträglichkeit jeder einzelnen Art, bevor du sie auswählst.
+Von den 13 genannten Arten vertragen die **Bergpalme** und die **Kentia-Palme** einen Platz mit hellem Schatten am besten. Ohne Tageslicht braucht aber auch sie eine geeignete Pflanzenlampe. Für Standorte mit wenig, aber vorhandenem Tageslicht hilft dir unser [Ratgeber zu Zimmerpflanzen für wenig Licht](/zimmerpflanzen-fur-schwach-beleuchtete/) – prüfe dort die Haustierverträglichkeit jeder einzelnen Art, bevor du sie auswählst.
 
 ### Was tun, wenn die Katze eine giftige Pflanze gefressen hat?
 
@@ -136,4 +160,4 @@ Von den zehn genannten Arten vertragen die **Bergpalme** und die **Kentia-Palme*
 
 ## Fazit
 
-Katzenhaushalt und Zimmerpflanzen schließen sich nicht aus – sie verlangen nur eine bewusste Auswahl. Mit der ASPCA als Prüfmaßstab und dem botanischen Namen als Kaufregel hast du eine große Auswahl: von der kompakten Haworthia und dem Zwergpfeffer fürs Regal über Calathea und Bostonfarn bis zu Areca-, Kentia- und Bananenpflanze für den großen Auftritt. Genauso wichtig ist die andere Seite der Liste: Echte Lilien gehören gar nicht ins Haus, und beliebte Arten wie Monstera, Efeutute und Einblatt gehören hinter geschlossene Türen. Dazu Katzengras als legale Alternative – dann bleibt es beim gelegentlichen Pfotenhieb statt beim Notruf.
+Katzenhaushalt und Zimmerpflanzen schließen sich nicht aus – sie verlangen nur eine bewusste Auswahl. Mit der ASPCA als Prüfmaßstab und dem botanischen Namen als Kaufregel hast du eine große Auswahl: von der kompakten Haworthia, Fittonia und dem Zwergpfeffer fürs Regal über Hoya, Maranta, Calathea und Bostonfarn bis zu Areca-, Kentia- und Bananenpflanze für den großen Auftritt. Genauso wichtig ist die andere Seite der Liste: Echte Lilien gehören gar nicht ins Haus, und beliebte Arten wie Monstera, Efeutute, Kroton und Einblatt gehören hinter geschlossene Türen. Dazu Katzengras als legale Alternative – dann bleibt es beim gelegentlichen Pfotenhieb statt beim Notruf.

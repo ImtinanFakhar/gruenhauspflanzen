@@ -10,7 +10,7 @@ category: "Zimmerpflanzen"
 seoTitle: "Calathea pflegen: Standort, Gießen & Luftfeuchtigkeit"
 imageAlt: "Calathea orbifolia mit großen, silbrig gestreiften Blättern in einem hellen Wohnzimmer"
 excerpt: "Die Calathea gilt als Diva unter den Zimmerpflanzen – mit dem richtigen Standort, weichem Gießwasser und genug Luftfeuchtigkeit zeigt sie ihre gemusterten Blätter von der besten Seite."
-relatedSlugs: ["zimmerpflanzen", "badezimmer-pflanzen", "ungiftige-zimmerpflanzen-fuer-katzen", "ungiftige-zimmerpflanzen-fuer-hunde"]
+relatedSlugs: ["zimmerpflanzen", "badezimmer-pflanzen", "ungiftige-zimmerpflanzen-fuer-katzen", "ungiftige-zimmerpflanzen-fuer-hunde", "kroton-pflege"]
 showToc: true
 ---
 

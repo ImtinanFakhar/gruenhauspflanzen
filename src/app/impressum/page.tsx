@@ -16,32 +16,29 @@ export default function ImpressumPage() {
                     <h1 className="text-4xl font-bold mb-8">Impressum</h1>
 
                     <div className="prose prose-lg max-w-none">
-                        <h2>Angaben gemäß § 5 TMG</h2>
+                        <h2>Angaben gemäß § 5 DDG</h2>
                         <p>
-                            Max Mustermann<br />
-                            Musterstraße 1<br />
-                            10115 Berlin<br />
-                            Deutschland
+                            Imtinan Fakhar<br />
+                            Kamalia<br />
+                            36350 Punjab<br />
+                            Pakistan
                         </p>
 
                         <h2>Kontakt</h2>
                         <p>
-                            E-Mail: <a href="mailto:hello@imtinan.dev">hello@imtinan.dev</a>
+                            E-Mail: <a href="mailto:hello@imtinan.dev">hello@imtinan.dev</a><br />
+                            Kommunikation in: Deutsch, English
                         </p>
 
-                        <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+                        <h2>Inhaltlich verantwortlich</h2>
                         <p>
-                            Max Mustermann<br />
-                            Musterstraße 1<br />
-                            10115 Berlin<br />
-                            Deutschland
+                            Imtinan Fakhar<br />
+                            Kamalia, 36350 Punjab, Pakistan
                         </p>
 
-                        <h2>Haftungsausschluss</h2>
-
-                        <h3>Haftung für Inhalte</h3>
+                        <h2>Haftung für Inhalte</h2>
                         <p>
-                            Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt.
+                            Die Inhalte dieser Website werden mit Sorgfalt erstellt.
                             Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können
                             wir jedoch keine Gewähr übernehmen.
                         </p>
@@ -53,13 +50,11 @@ export default function ImpressumPage() {
                             Inhalte auch keine Gewähr übernehmen.
                         </p>
 
-                        <h3>Urheberrecht</h3>
+                        <h2>Urheberrecht</h2>
                         <p>
-                            Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen
-                            Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung,
-                            Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der
-                            Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des
-                            jeweiligen Autors bzw. Erstellers.
+                            Die auf dieser Website erstellten Inhalte und Werke unterliegen dem
+                            Urheberrecht. Eine Verwertung außerhalb der gesetzlichen Grenzen bedarf
+                            der Zustimmung des jeweiligen Rechteinhabers.
                         </p>
 
                     </div>

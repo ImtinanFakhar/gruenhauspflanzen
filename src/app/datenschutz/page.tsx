@@ -49,9 +49,12 @@ export default function DatenschutzPage() {
 
                         <h2>2. Hosting</h2>
                         <p>
-                            Diese Website wird bei Vercel Inc. gehostet. Die Server befinden sich in verschiedenen
-                            Rechenzentren weltweit. Vercel ist ein US-amerikanisches Unternehmen, das sich zur
-                            Einhaltung der DSGVO verpflichtet hat.
+                            Diese Website wird über Cloudflare bereitgestellt. Beim Aufruf der Website
+                            können technisch erforderliche Daten in Server-Log-Dateien verarbeitet werden.
+                            Weitere Informationen finden Sie in der{' '}
+                            <a href="https://www.cloudflare.com/de-de/privacypolicy/" target="_blank" rel="noopener noreferrer">
+                                Datenschutzerklärung von Cloudflare
+                            </a>.
                         </p>
 
                         <h2>3. Allgemeine Hinweise und Pflichtinformationen</h2>
@@ -73,8 +76,10 @@ export default function DatenschutzPage() {
 
                         <h3>Cookies</h3>
                         <p>
-                            Diese Website verwendet keine Tracking-Cookies. Es werden lediglich technisch
-                            notwendige Cookies verwendet, die für den Betrieb der Website erforderlich sind.
+                            Diese Website verwendet technisch notwendige Cookies, die für den Betrieb
+                            der Website erforderlich sind. Darüber hinaus können die unten genannten
+                            Analyse- und Werbedienste Cookies oder ähnliche Technologien einsetzen,
+                            soweit Sie dem zugestimmt haben.
                         </p>
 
                         <h3>Kontaktformular</h3>
@@ -94,12 +99,68 @@ export default function DatenschutzPage() {
                             findet dabei nicht statt.
                         </p>
 
-                        <h2>6. Ihre Rechte</h2>
+                        <h3>Google Analytics</h3>
+                        <p>
+                            Diese Website nutzt Google Analytics, einen Webanalysedienst der Google
+                            Ireland Limited („Google“). Google Analytics hilft uns zu verstehen, welche
+                            Seiten genutzt werden, damit wir gruenhauspflanzen.de verbessern können.
+                            Google Analytics wird mit aktivierter IP-Anonymisierung eingebunden, sodass
+                            Ihre IP-Adresse vor der weiteren Verarbeitung gekürzt wird.
+                        </p>
+                        <p>
+                            Weitere Informationen finden Sie in den{' '}
+                            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                                Datenschutzinformationen von Google
+                            </a>.
+                        </p>
+
+                        <h2>6. Google AdSense</h2>
+                        <p>
+                            Diese Website nutzt Google AdSense, einen Webanzeigendienst der Google
+                            Ireland Limited („Google“), um Werbung bereitzustellen und deren Auslieferung
+                            zu messen. Je nach Einwilligung kann Google Cookies oder ähnliche Technologien
+                            verwenden und Anzeigen anhand früherer Besuche auf dieser oder anderen
+                            Websites personalisieren. Ohne Einwilligung werden die entsprechenden
+                            Consent-Signale als abgelehnt übermittelt; Google kann in diesem Fall nur
+                            eingeschränkte oder nicht personalisierte Werbung ausliefern.
+                        </p>
+                        <p>
+                            Bei der Anzeigenbereitstellung können insbesondere Geräte- und
+                            Browserinformationen, IP-Adresse, besuchte Seiten, Anzeigeninteraktionen und
+                            Consent-Signale verarbeitet und auch an Server außerhalb der Europäischen
+                            Union übertragen werden. Weitere Informationen finden Sie in den{' '}
+                            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+                                Datenschutzbestimmungen von Google
+                            </a>{' '}
+                            und in den{' '}
+                            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+                                Informationen zu Werbung bei Google
+                            </a>.
+                        </p>
+                        <p>
+                            Sie können die Ausführung von personalisierter Werbung deaktivieren, indem
+                            Sie die{' '}
+                            <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+                                Google Einstellungen für Werbung
+                            </a>{' '}
+                            aufrufen. Alternativ können Sie die Verwendung von Drittanbieter-Cookies für
+                            personalisierte Werbung deaktivieren, indem Sie die{' '}
+                            <a href="https://optout.networkadvertising.org/" target="_blank" rel="noopener noreferrer">
+                                Deaktivierungsseite der Network Advertising Initiative
+                            </a>{' '}
+                            aufrufen.
+                        </p>
+
+                        <h2>7. Ihre Rechte</h2>
                         <p>
                             Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger
                             und Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben
                             außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen.
+                            Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft
+                            widerrufen. Für Datenschutzfragen erreichen Sie uns unter{' '}
+                            <a href="mailto:hello@imtinan.dev">hello@imtinan.dev</a>.
                         </p>
+                        <p>Stand: Dezember 2026</p>
                     </div>
                 </div>
             </div>

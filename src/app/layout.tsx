@@ -65,6 +65,40 @@ export default function RootLayout({
         className={`${inter.variable} ${outfit.variable} antialiased min-h-screen flex flex-col`}
         style={{ fontFamily: "var(--font-inter), system-ui, sans-serif" }}
       >
+        <Script id="google-consent-defaults" strategy="beforeInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            window.gtag = function(){window.dataLayer.push(arguments);}
+            var storedConsent = null;
+            try {
+              storedConsent = localStorage.getItem('gruenhauspflanzen-google-consent');
+            } catch (error) {}
+            var googleConsent = storedConsent === 'granted' ? 'granted' : 'denied';
+            window.gruenhauspflanzenGoogleConsent = googleConsent;
+            window.gtag('consent', 'default', {
+              analytics_storage: googleConsent,
+              ad_storage: googleConsent,
+              ad_user_data: googleConsent,
+              ad_personalization: googleConsent,
+              wait_for_update: 500
+            });
+            window.gtag('set', 'ads_data_redaction', googleConsent !== 'granted');
+            window.gruenhauspflanzenSetConsent = function(granted) {
+              var consent = granted ? 'granted' : 'denied';
+              try {
+                localStorage.setItem('gruenhauspflanzen-google-consent', consent);
+              } catch (error) {}
+              window.gruenhauspflanzenGoogleConsent = consent;
+              window.gtag('consent', 'update', {
+                analytics_storage: consent,
+                ad_storage: consent,
+                ad_user_data: consent,
+                ad_personalization: consent
+              });
+              window.gtag('set', 'ads_data_redaction', consent !== 'granted');
+            };
+          `}
+        </Script>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-XDW2ZGYT96"
           strategy="afterInteractive"
@@ -72,9 +106,11 @@ export default function RootLayout({
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-XDW2ZGYT96');
+            window.gtag = window.gtag || function(){window.dataLayer.push(arguments);}
+            window.gtag('js', new Date());
+            window.gtag('config', 'G-XDW2ZGYT96', {
+              anonymize_ip: true
+            });
           `}
         </Script>
         <script

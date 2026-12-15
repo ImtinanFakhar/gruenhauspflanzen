@@ -86,12 +86,16 @@ export default function UberUnsPage() {
             <section className="section">
                 <div className="container">
                     <div className="max-w-3xl mx-auto text-center">
-                        <h2 className="text-3xl font-bold mb-4">Unsere Redaktion</h2>
+                        <h2 className="text-3xl font-bold mb-4">Wer hinter Grüne Hauspflanzen steht</h2>
                         <p className="text-gray-600 mb-8">
-                            Die Artikel auf Grüne Hauspflanzen werden von der
-                            Grüne Hauspflanzen Redaktion recherchiert und verfasst.
-                            Wir schreiben über Zimmerpflanzen, Pflegetipps, passende
-                            Standorte und grüne Wohnideen – verständlich und praxisnah.
+                            Grüne Hauspflanzen wird von Imtinan Fakhar betrieben. Er pflegt die
+                            Inhalte, recherchiert die Pflegetipps und hält die Anleitungen aktuell.
+                            Die Artikel entstehen aus sorgfältiger Recherche zu Zimmerpflanzen,
+                            passenden Standorten und grünen Wohnideen, verständlich und praxisnah
+                            aufbereitet. Fragen oder Hinweise erreichen ihn unter{' '}
+                            <a href="mailto:hello@imtinan.dev" className="text-emerald-700 underline">
+                                hello@imtinan.dev
+                            </a>.
                         </p>
                         <div className="inline-flex items-center gap-4 p-6 rounded-2xl bg-emerald-50">
                             <div className="flex-shrink-0 w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center">
@@ -100,8 +104,8 @@ export default function UberUnsPage() {
                                 </svg>
                             </div>
                             <div className="text-left">
-                                <h3 className="font-semibold text-lg">Grüne Hauspflanzen Redaktion</h3>
-                                <p className="text-gray-600 text-sm">Dein Ratgeber für Zimmerpflanzen und Pflanzenpflege</p>
+                                <h3 className="font-semibold text-lg">Imtinan Fakhar</h3>
+                                <p className="text-gray-600 text-sm">Betreiber von Grüne Hauspflanzen, dein Ratgeber für Zimmerpflanzen und Pflanzenpflege</p>
                             </div>
                         </div>
                     </div>

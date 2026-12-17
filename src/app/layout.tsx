@@ -52,6 +52,9 @@ export const metadata: Metadata = {
   verification: {
     google: "PFY_17eLr3Ylzj-nFaTawEytV3FuSE3sKRv-yPRTpJ4",
   },
+  other: {
+    "google-adsense-account": "ca-pub-3285869886336690",
+  },
 };
 
 export default function RootLayout({
@@ -113,6 +116,11 @@ export default function RootLayout({
             });
           `}
         </Script>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3285869886336690"
+          crossOrigin="anonymous"
+        ></script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

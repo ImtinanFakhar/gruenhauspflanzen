@@ -89,7 +89,7 @@ export default function UberUnsPage() {
                         <h2 className="text-3xl font-bold mb-6 text-center">Wer hinter Grüne Hauspflanzen steht</h2>
                         <div className="space-y-5 text-gray-600 leading-relaxed">
                             <p>
-                                Grüne Hauspflanzen wird von Imtinan Fakhar betrieben. Er pflegt die Inhalte,
+                                Grüne Hauspflanzen wird von Franz Xaver Bruckmayer betrieben. Er pflegt die Inhalte,
                                 recherchiert die Pflegetipps und hält die Anleitungen aktuell. Hinter der Seite
                                 steht keine große Redaktion und kein Botanikerteam, sondern ein Betreiber, der
                                 Pflanzenwissen aus verlässlichen Quellen zusammenträgt und so aufbereitet, dass
@@ -111,7 +111,7 @@ export default function UberUnsPage() {
                                     </svg>
                                 </div>
                                 <div className="text-left">
-                                    <h3 className="font-semibold text-lg">Imtinan Fakhar</h3>
+                                    <h3 className="font-semibold text-lg">Franz Xaver Bruckmayer</h3>
                                     <p className="text-gray-600 text-sm">Betreiber von Grüne Hauspflanzen, dein Ratgeber für Zimmerpflanzen und Pflanzenpflege</p>
                                 </div>
                             </div>
@@ -232,8 +232,8 @@ export default function UberUnsPage() {
                         <p className="text-gray-600 leading-relaxed mb-8">
                             Fragen zu einem Artikel, ein Fehler, der dir aufgefallen ist, oder ein
                             Pflanzenproblem, zu dem dir hier noch eine Anleitung fehlt? Schreib uns an{' '}
-                            <a href="mailto:hello@imtinan.dev" className="text-emerald-700 underline">
-                                hello@imtinan.dev
+                            <a href="mailto:kontakt@gruenhauspflanzen.de" className="text-emerald-700 underline">
+                                kontakt@gruenhauspflanzen.de
                             </a>{' '}
                             oder nutze unser{' '}
                             <Link href="/kontakt/" className="text-emerald-700 underline">

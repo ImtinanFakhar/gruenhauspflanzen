@@ -118,7 +118,7 @@ export default function KontaktPage() {
                                 </div>
                                 <h3 className="font-semibold text-lg mb-2">E-Mail</h3>
                                 <p className="text-gray-600">
-                                    Schreiben Sie an <a href="mailto:hello@imtinan.dev" className="text-emerald-700 font-medium hover:text-emerald-800">hello@imtinan.dev</a> und wir antworten so schnell wie möglich.
+                                    Schreiben Sie an <a href="mailto:kontakt@gruenhauspflanzen.de" className="text-emerald-700 font-medium hover:text-emerald-800">kontakt@gruenhauspflanzen.de</a> und wir antworten so schnell wie möglich.
                                 </p>
                             </div>
 

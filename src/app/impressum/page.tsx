@@ -18,22 +18,21 @@ export default function ImpressumPage() {
                     <div className="prose prose-lg max-w-none">
                         <h2>Angaben gemäß § 5 DDG</h2>
                         <p>
-                            Imtinan Fakhar<br />
-                            Kamalia<br />
-                            36350 Punjab<br />
-                            Pakistan
+                            Franz Xaver Bruckmayer<br />
+                            Chemnitzer Str. 82<br />
+                            44139 Dortmund
                         </p>
 
                         <h2>Kontakt</h2>
                         <p>
-                            E-Mail: <a href="mailto:hello@imtinan.dev">hello@imtinan.dev</a><br />
-                            Kommunikation in: Deutsch, English
+                            E-Mail: <a href="mailto:kontakt@gruenhauspflanzen.de">kontakt@gruenhauspflanzen.de</a><br />
+                            Kommunikation in: Deutsch
                         </p>
 
                         <h2>Inhaltlich verantwortlich</h2>
                         <p>
-                            Imtinan Fakhar<br />
-                            Kamalia, 36350 Punjab, Pakistan
+                            Franz Xaver Bruckmayer<br />
+                            Chemnitzer Str. 82, 44139 Dortmund
                         </p>
 
                         <h2>Haftung für Inhalte</h2>

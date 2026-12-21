@@ -158,7 +158,7 @@ export default function DatenschutzPage() {
                             außerdem ein Recht, die Berichtigung oder Löschung dieser Daten zu verlangen.
                             Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft
                             widerrufen. Für Datenschutzfragen erreichen Sie uns unter{' '}
-                            <a href="mailto:hello@imtinan.dev">hello@imtinan.dev</a>.
+                            <a href="mailto:kontakt@gruenhauspflanzen.de">kontakt@gruenhauspflanzen.de</a>.
                         </p>
                         <p>Stand: Dezember 2026</p>
                     </div>
